@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Buke",
+  "version": "1.0",
+  "description": "Comment on anything. Powered by one Go file.",
+  "icons": { "16": "icon.png" },
+  "permissions": ["activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
